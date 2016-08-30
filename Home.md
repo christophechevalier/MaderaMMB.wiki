@@ -7,5 +7,5 @@ Bienvenue sur le wiki de **MaderaMMB** :
 
 ## Intégration continue
 
-* master : ![Logo](doc/build-passing.png?raw=true)
-* dev : ![Logo](doc/build-passing.png?raw=true)
+* master :+1: 
+* dev :+1: 
