@@ -21,7 +21,7 @@ modifications...
 ## Branche d'intégration : master/dev
 
 Dans la branche **master**, rien ne doit être committé. Cette branche sert pour les releases.
-La branche **develop** elle fait office de branche d'intégration (intégration des fonctionnalités, des bugfix, des hotfix, ...).
+La branche **dev** elle fait office de branche d'intégration (intégration des fonctionnalités, des bugfix, des hotfix, ...).
 
 ## Branche de fonctionnalités
 
@@ -35,7 +35,7 @@ modifications...
 commits...
 ```
 
-Une fois la fonctionnalité testée, et fonctionnelle, on l'intègre à la branche **develop** :
+Une fois la fonctionnalité testée, et fonctionnelle, on l'intègre à la branche **dev** :
 
 ````console
 (feature-mafeature) # git checkout dev
@@ -72,7 +72,7 @@ Si une feature était en cours de développement :
 
 ## Branche de release
 
-Lors de la préparation d'une release, on créé une nouvelle branche, issue de la branche **develop** :
+Lors de la préparation d'une release, on créé une nouvelle branche, issue de la branche **dev** :
 
 ```console
 (dev) # git checkout -b release-1.2
@@ -99,8 +99,8 @@ Une fois la release prête à la distribution, on l'intègre dans la branche **m
 (master) # git merge --no-ff release-1.2
 (master) # git tag -a 1.2
 (master) # git checkout dev
-(develop) # git merge --no-ff release-1.2
-(develop) # git branch -d release-1.2
+(dev) # git merge --no-ff release-1.2
+(dev) # git branch -d release-1.2
 ```
 
 ## Branche de hotfix
@@ -118,7 +118,7 @@ commits...
 (master) # git merge --no-ff hotfix-1.2.1
 (master) # git tag -a 1.2.1
 
-(master) # git checkout develop
+(master) # git checkout dev
 (dev) # git merge --no-ff hotfix-1.2.1
 (dev) # git branch -d hotfix-1.2.1
 ```
