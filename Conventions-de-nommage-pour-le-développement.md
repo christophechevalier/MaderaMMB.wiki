@@ -21,7 +21,8 @@ Les classes commencent toujours par une majuscule. Chaque nouveau mot commence �
 majuscule. Le reste des lettres qui composent chaque mot est écrit en minuscules.
 
 ```console
-public class MyClass : MySuperClass {
+public class MyClass : MySuperClass 
+{
 
 }
 ```
@@ -58,7 +59,8 @@ public void MyFunc(int param1, int param2)
 Les variables membres d’une classe ne sont toujours préfixés d’un « _ ».
 
 ```console
-public class MyClass : AnotherClass {
+public class MyClass : AnotherClass 
+{
   int _myVar = 0;
 }
 ```
@@ -67,7 +69,8 @@ public class MyClass : AnotherClass {
 Les attributs privés débutent toujours par une minuscule (« **camelCase** »).
 
 ```console
-public void MyFunc() {
+public void MyFunc() 
+{
   int myVar = 0; // private variable
   MyClass myClass = MyClass(); // instanciation of a private object
   MySingletonClass mySingleton = MySingleton.GetInstance(); // access to a private singleton object
@@ -78,7 +81,8 @@ l’accesseur get/set automatise ce procédé).
 
 
 ```console
-public class MyClass : AnotherClass {
+public class MyClass : AnotherClass 
+{
   int _myVar = 0; // private variable
   public int MyVar {get{…}set{…}};
   public MySdClass mySdClass = mySdClass (); // instanciation of a public object
@@ -109,7 +113,8 @@ L’indentation est un principe fondamental de la programmation et n’est pas u
 convention. Son caractère obligatoire ne fait ici aucun doute.
 
 ```console
-if(toto == 2) {
+if(toto == 2) 
+{
 
 }
 ```
@@ -117,12 +122,14 @@ if(toto == 2) {
 La première instruction du bloc est décalée et l’indentation générale est deux (ou quatre) espaces.
 
 ```console
-if(toto == 2) {
+if(toto == 2) 
+{
   déclaration;
   instruction;
   instruction;
 
-  if(titi == 1) {
+  if(titi == 1) 
+  {
     instruction;
   }
 }
@@ -155,7 +162,8 @@ Toutes les fonctions et propriétés implémentées sont précédées d'un tag X
 /// This ...
 /// </summary>
 /// <remarks>The...<c>blab bla bla</c></remarks>
-private void TestAndWrite(CommonCard card) {
+private void TestAndWrite(CommonCard card) 
+{
 ...
 }
 ```
