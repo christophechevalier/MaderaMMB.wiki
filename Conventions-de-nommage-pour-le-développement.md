@@ -76,7 +76,7 @@ public void MyFunc()
   MySingletonClass mySingleton = MySingleton.GetInstance(); // access to a private singleton object
 }
 ```
-les attributs publics (« propriétés » de classe) commencent toujours par une majuscule (il est à noter que
+Les attributs publics (« propriétés » de classe) commencent toujours par une majuscule (il est à noter que
 l’accesseur get/set automatise ce procédé).
 
 
@@ -150,7 +150,7 @@ Les fichiers contenant les classes C# (« .cs ») suivent la nomenclature suivan
 *
 *=====================================================================*/
 
-Les constructeurs apparaîtrons en premier dans le fichier, suivis des destructeurs, des fonctions d’initialisation
+Les constructeurs apparaîtront en premier dans le fichier, suivis des destructeurs, des fonctions d’initialisation
 et enfin des autres fonctions.
 
 ## Commentaires
