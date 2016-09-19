@@ -7,19 +7,6 @@ Sur l'utilisation de git, un **Responsable** aura la tâche d'**administrer**, *
 Cependant, les 3 autres membres auront accès au dépôt principal [MaderaMMB](https://github.com/christophechevalier/MaderaMMB) en tant que collaborateur.
 Le but étant de faciliter l'organisation et d'établir des règles à suivre afin de mené à bien la réussite du projet.
 
-## Quelques règles à suivre
-
-Ne pas oubliez de référencer ces commits par le numéro de l'issue : 
-```console
-git branch feature-gestion-client
-git add .
-git commit
-Création de la classe Model.client #12
-
-- Ajouter ...
- 
-git push
-```
 Il sera donc composé de : 
 
 - 1 répertoire '**doc**' : qui contiendra les screenshots et le logo de l'application
