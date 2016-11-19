@@ -5,8 +5,3 @@ Bienvenue sur le wiki de **MaderaMMB** :
 * [[Conventions de nommage pour le développement]]
 
 ***
-
-## Intégration continue
-
-* master :+1: 
-* dev :+1: 
